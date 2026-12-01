@@ -18,13 +18,63 @@
 ---
 
 ## Problem-01
-**Problem Statement:** 
+**Problem Statement:** Swap two numbers using by reference, call by reference and call by value.
 
-**Status:** 
+**Status:** Done
 
 ### Code
 ```cpp
+#include <iostream>
+using namespace std;
 
+class Swap {
+public:
+    // call by value
+    void byValue(int a, int b) {
+        int temp = a;
+        a = b;
+        b = temp;
+        cout << "Inside byValue: a = " << a << ", b = " << b << endl;
+    }
+
+    // call by reference (using reference variables)
+    void byReference(int &a, int &b) {
+        int temp = a;
+        a = b;
+        b = temp;
+    }
+
+    // call by address (using pointers)
+    void byPointer(int *a, int *b) {
+        int temp = *a;
+        *a = *b;
+        *b = temp;
+    }
+};
+
+int main() {
+    Swap s;
+    int x, y;
+
+    cout << "Enter two numbers: ";
+    cin >> x >> y;
+
+    cout << "\nBefore swap: x = " << x << ", y = " << y << endl;
+
+    // 1. Call by value
+    s.byValue(x, y);
+    cout << "After byValue in main: x = " << x << ", y = " << y << endl;
+
+    // 2. Call by reference
+    s.byReference(x, y);
+    cout << "After byReference in main: x = " << x << ", y = " << y << endl;
+
+    // 3. Call by pointer
+    s.byPointer(&x, &y);
+    cout << "After byPointer in main: x = " << x << ", y = " << y << endl;
+
+    return 0;
+}
 ```
 
 ### Output
