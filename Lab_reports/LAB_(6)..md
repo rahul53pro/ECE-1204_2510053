@@ -31,25 +31,19 @@
 ```cpp
 #include <iostream>
 using namespace std;
-
 class Swap {
 public:
-    // call by value
     void byValue(int a, int b) {
         int temp = a;
         a = b;
         b = temp;
         cout << "Inside byValue: a = " << a << ", b = " << b << endl;
     }
-
-    // call by reference (using reference variables)
     void byReference(int &a, int &b) {
         int temp = a;
         a = b;
         b = temp;
     }
-
-    // call by address (using pointers)
     void byPointer(int *a, int *b) {
         int temp = *a;
         *a = *b;
@@ -60,21 +54,13 @@ public:
 int main() {
     Swap s;
     int x, y;
-
     cout << "Enter two numbers: ";
     cin >> x >> y;
-
     cout << "\nBefore swap: x = " << x << ", y = " << y << endl;
-
-    // 1. Call by value
     s.byValue(x, y);
     cout << "After byValue in main: x = " << x << ", y = " << y << endl;
-
-    // 2. Call by reference
     s.byReference(x, y);
     cout << "After byReference in main: x = " << x << ", y = " << y << endl;
-
-    // 3. Call by pointer
     s.byPointer(&x, &y);
     cout << "After byPointer in main: x = " << x << ", y = " << y << endl;
 
@@ -100,19 +86,16 @@ int main() {
 ```cpp
 #include <iostream>
 using namespace std;
-
 class triangle
 {
 private:
     float s1, s2, s3;
-
 public:
     void getSides()
     {
         cout << "Enter three sides: ";
         cin >> s1 >> s2 >> s3;
     }
-
     void checkTriangle()
     {
         if (s1 == s2 && s2 == s3)
