@@ -92,13 +92,51 @@ int main() {
 ---
 
 ## Problem-02
-**Problem Statement:** 
+**Problem Statement:** Write a C++ program to create a class called triangle that has private member variables for the lengths of its three sides. Implement member functions to determine if the triangle is equilateral, isosceles, or scalene.
 
 **Status:** 
 
 ### Code
 ```cpp
+#include <iostream>
+using namespace std;
 
+class triangle
+{
+private:
+    float s1, s2, s3;
+
+public:
+    void getSides()
+    {
+        cout << "Enter three sides: ";
+        cin >> s1 >> s2 >> s3;
+    }
+
+    void checkTriangle()
+    {
+        if (s1 == s2 && s2 == s3)
+        {
+            cout << "The triangle is Equilateral." << endl;
+        }
+        else if (s1 == s2 || s2 == s3 || s1 == s3)
+        {
+            cout << "The triangle is Isosceles." << endl;
+        }
+        else
+        {
+            cout << "The triangle is Scalene." << endl;
+        }
+    }
+};
+
+int main()
+{
+    triangle t1;
+    t1.getSides();
+    t1.checkTriangle();
+    return 0;
+}
 ```
 
 ### Output
