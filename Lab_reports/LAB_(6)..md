@@ -14,6 +14,11 @@
 3. [Problem-03](#problem-03)
 4. [Problem-04](#problem-04)
 5. [Problem-05](#problem-05)
+6. [Problem-06](#problem-06)
+7. [Problem-07](#problem-07)
+8. [Problem-08](#problem-08)
+9. [Problem-09](#problem-09)
+10. [Problem-101](#problem-10)
 
 ---
 
