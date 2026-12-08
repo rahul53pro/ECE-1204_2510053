@@ -18,7 +18,7 @@
 7. [Problem-07](#problem-07)
 8. [Problem-08](#problem-08)
 9. [Problem-09](#problem-09)
-10. [Problem-101](#problem-10)
+10. [Problem-10](#problem-10)
 
 ---
 
@@ -390,6 +390,42 @@ int main()
 ---
 
 ## Problem-08
+**Problem Statement:** 
+
+**Status:** 
+
+### Code
+```cpp
+
+```
+
+### Output
+
+<img src="">
+
+### Discussion
+
+---
+
+## Problem-09
+**Problem Statement:** 
+
+**Status:** 
+
+### Code
+```cpp
+
+```
+
+### Output
+
+<img src="">
+
+### Discussion
+
+---
+
+## Problem-10
 **Problem Statement:** 
 
 **Status:** 
