@@ -104,23 +104,24 @@ Changes made to the formal parameters directly affect the original variables.
 ```cpp
 #include <iostream>
 using namespace std;
-class triangle
+class Triangle
 {
 private:
-    float s1, s2, s3;
+    float x, y, z;
 public:
-    void getSides()
+    Triangle(int a, int b, int c)
     {
-        cout << "Enter three sides: ";
-        cin >> s1 >> s2 >> s3;
+        x = a;
+        y = b;
+        z = c;
     }
     void checkTriangle()
     {
-        if (s1 == s2 && s2 == s3)
+        if (x == y && x == z)
         {
             cout << "The triangle is Equilateral." << endl;
         }
-        else if (s1 == s2 || s2 == s3 || s1 == s3)
+        else if (x == y || y == z || z == x)
         {
             cout << "The triangle is Isosceles." << endl;
         }
@@ -133,9 +134,8 @@ public:
 
 int main()
 {
-    triangle t1;
-    t1.getSides();
-    t1.checkTriangle();
+    Triangle T(4,5,5);
+    T.checkTriangle();
     return 0;
 }
 ```
@@ -145,7 +145,9 @@ int main()
 <img src="">
 
 ### Discussion
-
+Equilateral Triangle : All three sides are equal.
+Isosceles Triangle : Any two sides are equal.
+Scalene Triangle : All three sides are different.
 
 ---
 
