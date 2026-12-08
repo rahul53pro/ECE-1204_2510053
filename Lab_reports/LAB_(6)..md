@@ -332,12 +332,53 @@ Here:
 
 ## Problem-07
 **Problem Statement:** 
-
+Dynamic Memory Allocation of an Array of Objects Using new[] and delete[].
 **Status:** 
 
 ### Code
 ```cpp
+#include <iostream>
+using namespace std;
+class Student
+{
+private:
+    int id;
+public:
+    Student()
+    {
+        id = 0;
+    }
+    void getData()
+    {
+        cout << "Enter student ID: ";
+        cin >> id;
+    }
+    void display()
+    {
+        cout << "Student ID: " << id << endl;
+    }
+};
+int main()
+{
+    int n;
+    cout << "Number of students: ";
+    cin >> n;
+    Student *ptr = new Student[n];
+    
+    for (int i = 0; i < n; i++)
+    {
+        ptr[i].getData();
+    }
+    cout << "\nStudent Information:\n";
 
+    for (int i = 0; i < n; i++)
+    {
+        ptr[i].display();
+    }
+    
+    delete[] ptr;
+    return 0;
+}
 ```
 
 ### Output
