@@ -231,7 +231,7 @@ int main()
 
 ### Output
 
-<img src="">
+<img src="https://github.com/rahul53pro/ECE-1204_2510053/blob/main/Outputs/LAB-6/Screenshot%202026-12-09%20042311.png">
 
 ### Discussion
 A constructor is a special member function of a class that is automatically called when an object is created. When we use new with a class, the constructor is automatically invoked to initialize the dynamically allocated object.
@@ -244,6 +244,46 @@ Important concepts:
 ---
 
 ## Problem-05
+**Problem Statement:** 
+Dynamic Memory Allocation and Initialization(using constructor) of an Object Using new.
+**Status:** 
+
+### Code
+```cpp
+#include <iostream>
+using namespace std;
+class MyClass
+{
+private:
+    int x, y;
+public:
+    MyClass(int a, int b)
+    {
+        x = a;
+        y = b;
+    }
+    void display()
+    {
+        cout << "Value of x = " << x << endl;
+        cout << "Value of y = " << y << endl;
+    }
+};
+int main()
+{
+    MyClass *ptr = new MyClass(10, 20);
+    ptr->display();
+    delete ptr;
+    return 0;
+}
+```
+
+### Output
+
+<img src="">
+
+### Discussion
+
+## Problem-06
 **Problem Statement:** 
 
 **Status:** 
@@ -259,5 +299,40 @@ Important concepts:
 
 ### Discussion
 
+---
+
+## Problem-07
+**Problem Statement:** 
+
+**Status:** 
+
+### Code
+```cpp
+
+```
+
+### Output
+
+<img src="">
+
+### Discussion
+
+---
+
+## Problem-08
+**Problem Statement:** 
+
+**Status:** 
+
+### Code
+```cpp
+
+```
+
+### Output
+
+<img src="">
+
+### Discussion
 
 ---
