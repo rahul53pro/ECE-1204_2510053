@@ -60,6 +60,39 @@ int main()
 ### Discussion
 Call by value is a method of passing arguments to a function in which copies of the actual arguments are passed to the function. Changes made to the formal parameters do not affect the original variables.
 
+### Call by reference :
+
+### Code :
+```cpp
+#include <iostream>
+using namespace std;
+class Myclass
+{
+public:
+    void swapping(int &x, int &y)
+    {
+        int temp;
+        temp = x;
+        x = y;
+        y = temp;
+        cout << "Inside function swapping : " << "x = " << x << " and " << "y = " << y << endl;
+    }
+};
+int main()
+{
+    Myclass OBJ;
+    int x = 10, y = 20;
+    OBJ.swapping(x, y);
+    cout << "After the function ends : " << "x = " << x << " and " << "y = " << y << endl;
+    return 0;
+}
+```
+### Output
+<img src="">
+
+### Discussion
+Changes made to the formal parameters directly affect the original variables.
+
 ---
 
 ## Problem-02
