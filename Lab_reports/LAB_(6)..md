@@ -153,12 +153,41 @@ Scalene Triangle : All three sides are different.
 
 ## Problem-03
 **Problem Statement:** 
-
+Dynamic Memory Allocation of Basic Data Types Using new and delete (int, float, long, char).
 **Status:** 
 
 ### Code
 ```cpp
+#include <iostream>
+using namespace std;
 
+int main()
+{
+    int *a = new int;
+    float *b = new float;
+    long *c = new long;
+    char *d = new char;
+
+    // Assigning values
+    *a = 100;
+    *b = 25.5;
+    *c = 123456789L;
+    *d = 'A';
+
+    // Displaying values
+    cout << "Integer value: " << *a << endl;
+    cout << "Float value: " << *b << endl;
+    cout << "Long value: " << *c << endl;
+    cout << "Character value: " << *d << endl;
+
+    // Releasing allocated memory
+    delete a;
+    delete b;
+    delete c;
+    delete d;
+
+    return 0;
+}
 ```
 
 ### Output
@@ -166,7 +195,7 @@ Scalene Triangle : All three sides are different.
 <img src="">
 
 ### Discussion
-
+Dynamic memory allocation is the process of allocating memory to variables or objects during program execution (runtime), rather than allocating memory at compile time.
 
 ---
 
