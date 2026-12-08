@@ -158,6 +158,7 @@ Dynamic Memory Allocation of Basic Data Types Using new and delete (int, float, 
 
 ### Code
 ```cpp
+
 #include <iostream>
 using namespace std;
 
@@ -168,19 +169,16 @@ int main()
     long *c = new long;
     char *d = new char;
 
-    // Assigning values
     *a = 100;
     *b = 25.5;
     *c = 123456789L;
     *d = 'A';
 
-    // Displaying values
     cout << "Integer value: " << *a << endl;
     cout << "Float value: " << *b << endl;
     cout << "Long value: " << *c << endl;
     cout << "Character value: " << *d << endl;
 
-    // Releasing allocated memory
     delete a;
     delete b;
     delete c;
