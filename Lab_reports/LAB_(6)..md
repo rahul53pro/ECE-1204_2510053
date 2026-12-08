@@ -26,44 +26,29 @@
 **Problem Statement:** Swap two numbers using by reference, call by reference and call by value.
 
 **Status:** Done
-
+### Call by value :  
 ### Code
 ```cpp
 #include <iostream>
 using namespace std;
-class Swap {
+class Myclass
+{
 public:
-    void byValue(int a, int b) {
-        int temp = a;
-        a = b;
-        b = temp;
-        cout << "Inside byValue: a = " << a << ", b = " << b << endl;
-    }
-    void byReference(int &a, int &b) {
-        int temp = a;
-        a = b;
-        b = temp;
-    }
-    void byPointer(int *a, int *b) {
-        int temp = *a;
-        *a = *b;
-        *b = temp;
+    void swapping(int x, int y)
+    {
+        int temp;
+        temp = x;
+        x = y;
+        y = temp;
+        cout << "Inside function swapping : " << "x = " << x << " and " << "y = " << y << endl;
     }
 };
-
-int main() {
-    Swap s;
-    int x, y;
-    cout << "Enter two numbers: ";
-    cin >> x >> y;
-    cout << "\nBefore swap: x = " << x << ", y = " << y << endl;
-    s.byValue(x, y);
-    cout << "After byValue in main: x = " << x << ", y = " << y << endl;
-    s.byReference(x, y);
-    cout << "After byReference in main: x = " << x << ", y = " << y << endl;
-    s.byPointer(&x, &y);
-    cout << "After byPointer in main: x = " << x << ", y = " << y << endl;
-
+int main()
+{
+    Myclass OBJ;
+    int x = 10, y = 20;
+    OBJ.swapping(x, y);
+    cout << "After the function ends : " << "x = " << x << " and " << "y = " << y << endl;
     return 0;
 }
 ```
@@ -73,7 +58,7 @@ int main() {
 <img src="">
 
 ### Discussion
-
+Call by value is a method of passing arguments to a function in which copies of the actual arguments are passed to the function. Changes made to the formal parameters do not affect the original variables.
 
 ---
 
