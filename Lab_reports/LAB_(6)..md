@@ -391,7 +391,7 @@ int main()
 
 ## Problem-08
 **Problem Statement:** 
-
+Demonstration of Constructors and Destructors in Dynamically Allocated Objects.
 **Status:** 
 
 ### Code
@@ -409,7 +409,7 @@ int main()
 
 ## Problem-09
 **Problem Statement:** 
-
+Dynamic Memory Allocation of Strings Using new and delete.
 **Status:** 
 
 ### Code
@@ -427,7 +427,7 @@ int main()
 
 ## Problem-10
 **Problem Statement:** 
-
+10.Write a C++ program to dynamically allocate memory for storing students' marks using new, calculate the average marks, and release the memory using delete[].
 **Status:** 
 
 ### Code
