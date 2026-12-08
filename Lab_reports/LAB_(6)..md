@@ -190,7 +190,7 @@ int main()
 
 ### Output
 
-<img src="">
+<img src="https://github.com/rahul53pro/ECE-1204_2510053/blob/main/Outputs/LAB-6/Screenshot%202026-12-09%20033338.png">
 
 ### Discussion
 Dynamic memory allocation is the process of allocating memory to variables or objects during program execution (runtime), rather than allocating memory at compile time.
@@ -199,12 +199,34 @@ Dynamic memory allocation is the process of allocating memory to variables or ob
 
 ## Problem-04
 **Problem Statement:** 
-
+Dynamic Memory Allocation and Initialization (using constructor) of a Variable Using new.
 **Status:** 
 
 ### Code
 ```cpp
-
+#include <iostream>
+using namespace std;
+class MyClass
+{
+private:
+    int x;
+public:
+    MyClass(int a)
+    {
+        x = a;
+    }
+    void display()
+    {
+        cout << "Value of x = " << x << endl;
+    }
+};
+int main()
+{
+    MyClass *ptr = new MyClass(100);
+    ptr->display();
+    delete ptr;
+    return 0;
+}
 ```
 
 ### Output
@@ -212,7 +234,12 @@ Dynamic memory allocation is the process of allocating memory to variables or ob
 <img src="">
 
 ### Discussion
-
+A constructor is a special member function of a class that is automatically called when an object is created. When we use new with a class, the constructor is automatically invoked to initialize the dynamically allocated object.
+Important concepts:
+- new – Allocates memory dynamically.
+- Constructor – Initializes the object.
+- Pointer – Stores the address of the allocated memory.
+- delete – Releases the allocated memory.
 
 ---
 
