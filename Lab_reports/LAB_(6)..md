@@ -318,7 +318,7 @@ int main()
 
 ### Output
 
-<img src="">
+<img src="https://github.com/rahul53pro/ECE-1204_2510053/blob/main/Outputs/LAB-6/Screenshot%202026-12-09%20044253.png">
 
 ### Discussion
 Here:
