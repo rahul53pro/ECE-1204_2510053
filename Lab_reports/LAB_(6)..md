@@ -285,12 +285,35 @@ int main()
 
 ## Problem-06
 **Problem Statement:** 
-
+Dynamic Memory Allocation of an Array Using new[] and delete[].
 **Status:** 
 
 ### Code
 ```cpp
+#include <iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cout << "Size of the array : ";
+    cin >> n;
+    int *arr = new int[n];
+    cout << "Enter " << n << " elements : ";
 
+    for (int i = 0; i < n; i++)
+    {
+        cin >> arr[i];
+    }
+    cout << "Elements are : ";
+
+    for (int i = 0; i < n; i++)
+    {
+        cout << arr[i] << " ";
+    }
+    cout << endl;
+    delete[] arr;
+    return 0;
+}
 ```
 
 ### Output
@@ -298,6 +321,12 @@ int main()
 <img src="">
 
 ### Discussion
+Here:
+- int represents the data type.
+- *arr declares an integer pointer.
+- new[] allocates memory for an array.
+- [5] specifies the number of elements.
+- The delete[] operator releases the entire dynamically allocated array memory.
 
 ---
 
